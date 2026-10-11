@@ -62,26 +62,26 @@ cmp ***X***, ***Y*** | Из ***X*** вычитает ***Y***, выставляе
     </tr>
     <tr>
       <th>4</th>
-      <td align="center">clr a</td><td align="center">mov b, a</td><td align="center">mov c, a</td><td align="center">mov d, a</td>
-      <td align="center">mov a, b</td><td align="center">clr b</td><td align="center">mov c, b</td><td align="center">mov d, b</td>
-      <td align="center">mov a, c</td><td align="center">mov b, c</td><td align="center">clr c</td><td align="center">mov d, c</td>
-      <td align="center">mov a, d</td><td align="center">mov b, d</td><td align="center">mov c, d</td><td align="center">clr d</td>
-    </tr>
-    <tr>
-      <th>5</th>
       <td align="center">ld a, a</td><td align="center">ld b, a</td><td align="center">ld c, a</td><td align="center">ld d, a</td>
       <td align="center">ld a, b</td><td align="center">ld b, b</td><td align="center">ld c, b</td><td align="center">ld d, b</td>
       <td align="center">ld a, c</td><td align="center">ld b, c</td><td align="center">ld c, c</td><td align="center">ld d, c</td>
       <td align="center">ld a, d</td><td align="center">ld b, d</td><td align="center">ld c, d</td><td align="center">ld d, d</td>
     </tr>
     <tr>
-      <th>6</th>
+      <th>5</th>
       <td align="center">ld a</td><td align="center">ld b</td><td align="center">ld c</td><td align="center">ld d</td>
       <td align="center">ldi a</td><td align="center">ldi b</td><td align="center">ldi c</td><td align="center">ldi d</td>
       <td align="center">jz</td><td align="center">js</td><td align="center">jc</td><td align="center">jo</td>
       <td align="center">jnz</td><td align="center">jns</td><td align="center">jnc</td><td align="center">jno</td>
     </tr>
-        <tr>
+    <tr>
+      <th>6</th>
+      <td align="center">clr a</td><td align="center">mov b, a</td><td align="center">mov c, a</td><td align="center">mov d, a</td>
+      <td align="center">mov a, b</td><td align="center">clr b</td><td align="center">mov c, b</td><td align="center">mov d, b</td>
+      <td align="center">mov a, c</td><td align="center">mov b, c</td><td align="center">clr c</td><td align="center">mov d, c</td>
+      <td align="center">mov a, d</td><td align="center">mov b, d</td><td align="center">mov c, d</td><td align="center">clr d</td>
+    </tr>
+    <tr>
       <th>7</th>
       <td align="center">jmp a</td><td align="center">cmp b, a</td><td align="center">cmp c, a</td><td align="center">cmp d, a</td>
       <td align="center">cmp a, b</td><td align="center">jmp b</td><td align="center">cmp c, b</td><td align="center">cmp d, b</td>
