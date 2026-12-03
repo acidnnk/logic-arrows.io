@@ -15,7 +15,7 @@
       <td valign="top" width="50%">
         <h3>
           <a href="https://logic-arrows.io/map-43Qx6G7w">
-            <img src="/img/image.png" alt="ОЗУ 1152 байта"><br>
+            <img src="/img/ram_1152_bytes.png" alt="ОЗУ 1152 байта"><br>
 <b>ОЗУ 1152 байта</b>
           </a>
         </h3>
