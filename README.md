@@ -74,11 +74,11 @@
 
 
 
-## <a name="old_maps"></a>Устаревшие карты
+### <a name="old_maps"></a>Устаревшие карты
 
-## <a name="trash_maps"></a>Карты-мусорки
+### <a name="trash_maps"></a>Карты-мусорки
 
-## <a name="test_maps"></a>Тестовые карты
+### <a name="test_maps"></a>Тестовые карты
 
 
 
