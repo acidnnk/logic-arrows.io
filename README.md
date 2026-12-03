@@ -31,7 +31,7 @@
       </td>
       <td valign="top" width="50%">
         <h3>
-          <a href="/computer/ru/README.md">
+          <a href="/ru/computer/README.md">
             <b>Пока не готово</b><br>
           </a>
         </h3>
