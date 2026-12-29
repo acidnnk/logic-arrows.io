@@ -50,13 +50,14 @@
       </td>
     </tr>
     <tr>
-      <td valign="top">
+      <td valign="top" width="50%">
         <h3>
-          <a href="">
-            <b>Название</b><br>
+          <a href="https://logic-arrows.io/map-sm0ib0yK">
+            <img src="/img/mul_and_div.png" alt="Деление и умножение"><br>
+            <b>Деление и умножение</b><br>
           </a>
         </h3>
-        <b>Описание и обсуждение</b><br><br>
+        <b>Арифметические блоки деления и умножения с разной разрядностью (8, 16, 32 бита)</b><br><br>
       </td>
       <td valign="top">
         <h3>
