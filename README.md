@@ -61,7 +61,7 @@
       </td>
       <td valign="top" width="50%">
         <h3>
-          <a href="https://logic-arrows.io/map-sm0ib0yK">
+          <a href="https://logic-arrows.io/map-Sr09-KkW">
             <img src="/img/matrices.png" alt="Выставка дисплеев"><br>
             <b>Выставка дисплеев</b><br>
           </a>
