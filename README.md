@@ -59,13 +59,14 @@
         </h3>
         <b>Арифметические блоки деления и умножения с разной разрядностью (8, 16, 32 бита)</b><br><br>
       </td>
-      <td valign="top">
+      <td valign="top" width="50%">
         <h3>
-          <a href="">
-            <b>Название</b><br>
+          <a href="https://logic-arrows.io/map-sm0ib0yK">
+            <img src="/img/matrices.png" alt="Выставка дисплеев"><br>
+            <b>Выставка дисплеев</b><br>
           </a>
         </h3>
-        <b>Описание</b><br><br>
+        <b>Выставка матриц разного типа, цвета, плотности</b><br><br>
       </td>
     </tr>
   </thead>
