@@ -23,7 +23,7 @@
       </td>
       <td valign="top" width="50%">
         <h3>
-          <a href="/ru/computer/README.md">
+          <a href="">
             <b>Пока не готово</b><br>
           </a>
         </h3>
@@ -31,7 +31,7 @@
       </td>
     </tr>
     <tr>
-      <td valign="top">
+      <td valign="top" width="50%">
         <h3>
           <a href="">
             <b>Пока не готово</b><br>
@@ -72,19 +72,154 @@
   </thead>
 </table>
 
-<br><br>
+<br>
 
 
 
 
 ### <a name="old_maps"></a>Устаревшие карты
 
+<table>
+  <thead>
+    <tr>
+      <td valign="top" width="33%">
+        <h3>
+          <a href="">
+            <img src="/img/root.png" alt="Корень числа"><br>
+            <b>Корень числа</b><br>
+          </a>
+        </h3>
+        <b>Корень числа</b><br><br>
+      </td>
+      <td valign="top" width="33%">
+        <h3>
+          <a href="">
+            <img src="/img/not_ram_1024_bytes.png" alt="NOT ОЗУ 1024 байта"><br>
+            <b>NOT ОЗУ 1024 байта</b><br>
+          </a>
+        </h3>
+        <b>NOT ОЗУ 1024 байта</b><br><br>
+      </td>
+      <td valign="top" width="33%">
+        <h3>
+          <a href="">
+            <img src="/img/xor_ram_256_bytes.png" alt="XOR ОЗУ 256 байт"><br>
+            <b>XOR ОЗУ 256 байт</b><br>
+          </a>
+        </h3>
+        <b>XOR ОЗУ 256 байт</b><br><br>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="33%">
+        <h3>
+          <a href="">
+            <img src="/img/calculator.png" alt="Калькулятор"><br>
+            <b>Калькулятор</b><br>
+          </a>
+        </h3>
+        <b>Калькулятор</b><br><br>
+      </td>
+      <td valign="top" width="33%">
+        <h3>
+          <a href="">
+            <img src="/img/image_system.png" alt="Система вывода изображения"><br>
+            <b>Система вывода изображения</b><br>
+          </a>
+        </h3>
+        <b>Система вывода изображения</b><br><br>
+      </td>
+    </tr>
+  </thead>
+</table>
+
+<br>
+
 ### <a name="trash_maps"></a>Карты-мусорки
+
+<table>
+  <thead>
+    <tr>
+      <td valign="top" width="25%">
+        <h3>
+          <a href="">
+            <b>Заброшенные проекты</b><br>
+          </a>
+        </h3>
+        <b>Заброшенные проекты</b><br><br>
+      </td>
+      <td valign="top" width="25%">
+        <h3>
+          <a href="">
+            <b>Заброшенные дисплеи</b><br>
+          </a>
+        </h3>
+        <b>Заброшенные дисплеи</b><br><br>
+      </td>
+      <td valign="top" width="25%">
+        <h3>
+          <a href="">
+            <b>Общая мусорка</b><br>
+          </a>
+        </h3>
+        <b>Сборник истории разработки почти всех моих схем</b><br><br>
+      </td>
+      <td valign="top" width="25%">
+        <h3>
+          <a href="">
+            <b>Мусорка ОЗУ</b><br>
+          </a>
+        </h3>
+        <b>Все наработки и хронология создания нескольких ОЗУ</b><br><br>
+      </td>
+    </tr>
+  </thead>
+</table>
+
+<br>
 
 ### <a name="test_maps"></a>Тестовые карты
 
-<br><br>
+<table>
+  <thead>
+    <tr>
+      <td valign="top" width="25%">
+        <h3>
+          <a href="">
+            <b>---</b><br>
+          </a>
+        </h3>
+        <b>---</b><br><br>
+      </td>
+      <td valign="top" width="25%">
+        <h3>
+          <a href="">
+            <b>---</b><br>
+          </a>
+        </h3>
+        <b>---</b><br><br>
+      </td>
+      <td valign="top" width="25%">
+        <h3>
+          <a href="">
+            <b>---</b><br>
+          </a>
+        </h3>
+        <b>---</b><br><br>
+      </td>
+      <td valign="top" width="25%">
+        <h3>
+          <a href="">
+            <b>---</b><br>
+          </a>
+        </h3>
+        <b>---</b><br><br>
+      </td>
+    </tr>
+  </thead>
+</table>
 
+<br><br>
 
 
 
