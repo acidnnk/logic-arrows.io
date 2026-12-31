@@ -246,7 +246,7 @@
 
 ### <a name="discussion"></a>Обсуждение карт в Discord
 
-- [Benchmark ОЗУ 256 байт](
+- [Benchmark ОЗУ 256 байт](https://discord.com/channels/1139657094459560006/1588326440666136656)
 - [Пирамидальная ОЗУ 1152 байта](https://discord.com/channels/1139657094459560006/1548388616219131955)
 - [NOT ОЗУ 1024 байта](https://discord.com/channels/1139657094459560006/1424418610331259031)
 - [XOR ОЗУ 256 байт](https://discord.com/channels/1139657094459560006/1413613778708463666)
