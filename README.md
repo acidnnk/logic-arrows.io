@@ -85,16 +85,16 @@
     <tr>
       <td valign="top" width="33%">
         <h3>
-          <a href="">
+          <a href="https://logic-arrows.io/map-FgAA2WaJ">
             <img src="/img/root.png" alt="Корень числа"><br>
             <b>Корень числа</b><br>
           </a>
         </h3>
-        <b>Механизм нахождения корня из любого числа формата UQ16.16 степени от 1 до 32</b><br><br>
+        <b>Механизм нахождения корня степени от 1 до 32 из произвольного числа в формате UQ16.16 </b><br><br>
       </td>
       <td valign="top" width="33%">
         <h3>
-          <a href="">
+          <a href="https://logic-arrows.io/map-wEyphc8Q">
             <img src="/img/not_ram_1024_bytes.png" alt="NOT ОЗУ 1024 байта"><br>
             <b>NOT ОЗУ 1024 байта</b><br>
           </a>
@@ -103,7 +103,7 @@
       </td>
       <td valign="top" width="33%">
         <h3>
-          <a href="">
+          <a href="https://logic-arrows.io/map-tcBnrtiy">
             <img src="/img/xor_ram_256_bytes.png" alt="XOR ОЗУ 256 байт"><br>
             <b>XOR ОЗУ 256 байт</b><br>
           </a>
@@ -114,7 +114,7 @@
     <tr>
       <td valign="top" width="33%">
         <h3>
-          <a href="">
+          <a href="https://logic-arrows.io/map-aSIlNYf8">
             <img src="/img/calculator.png" alt="Калькулятор"><br>
             <b>Калькулятор</b><br>
           </a>
@@ -123,7 +123,7 @@
       </td>
       <td valign="top" width="33%">
         <h3>
-          <a href="">
+          <a href="https://logic-arrows.io/map-xCf8uz5t">
             <img src="/img/image_system.png" alt="Система вывода изображения"><br>
             <b>Система вывода изображения</b><br>
           </a>
