@@ -208,7 +208,7 @@
             <b>Тест 2</b><br>
           </a>
         </h3>
-        <b>Заполнение памяти зигзагами на <a href="https://logic-arrows.io/map-computer-32k">компьютере v2 Чубрика с 32 КБ его ОЗУ</a></b><br><br>
+        <b>Заполнение памяти зигзагами на <a href="https://github.com/chubrik/LogicArrows/tree/main/ru/computer-v2">компьютере v2 Чубрика с 32 КБ его ОЗУ</a></b><br><br>
       </td>
       <td valign="top" width="25%">
         <h3>
@@ -216,7 +216,7 @@
             <b>Тест 3</b><br>
           </a>
         </h3>
-        <b>Заполнение памяти зигзагами на <a href="https://logic-arrows.io/map-computer">компьютере v2 Чубрика с 1 КБ его ОЗУ</a></b><br><br>
+        <b>Заполнение памяти зигзагами на <a href="https://github.com/chubrik/LogicArrows/tree/main/ru/computer-v2">компьютере v2 Чубрика с 1 КБ его ОЗУ</a></b><br><br>
       </td>
       <td valign="top" width="25%">
         <h3>
