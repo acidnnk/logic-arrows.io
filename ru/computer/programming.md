@@ -1,24 +1,22 @@
 # Таблица инструкций
 <br>
 
-Версия [таблицы инструкций компьютера Аркадия Чубрика](https://github.com/chubrik/LogicArrows/blob/main/ru/computer-v2/programming.md), расположенная как в архитектуре моего будущего процессора
+
+Версия [таблицы инструкций компьютера Аркадия Чубрика](https://github.com/chubrik/LogicArrows/blob/main/ru/computer-v2/programming.md#%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B9), расположенная как в архитектуре моего будущего процессора
 <br>
+
 
 ## Инструкции, отличающиеся от архитектуры Аркадия
 
-Инструкция | Описание | Пример кода/<br>влияние на флаги
+Инструкция | Описание | Пример кода
 ---|---|---
-wait | Останавливает выполнение программы, после повторного нажатия кнопки **RUN** | `wait`
-snd | Переключает процессор на вторую таблицу инструкций на один такт | `snd`
-push ***X*** | Копирует значение из ***X*** и помещает в стек | `push a`
-pop ***X*** | Достаёт значение из стека и помещает в ***X*** | `pop a`
-call | Берёт текущее значение из IP, увеличивает на 2, сохраняет в стек и совершает безусловный переход по адресу из операнда | `call 0xC4`
-ret | Берёт значение из стека и совершает безусловный переход по нему | `ret`
-cmp ***X***, ***Y*** | Из ***X*** вычитает ***Y***, выставляет только флаги | Z, S, C, O
+wait | Останавливает выполнение программы, продолжает после повторного нажатия кнопки **RUN** | `wait`
 
-### Описание остальных инструкций соответствует описанию на [репозитории Аркадия](https://github.com/chubrik/LogicArrows/blob/main/ru/computer-v2/programming.md)
+
+### Описание остальных инструкций соответствует описанию на [репозитории Аркадия](https://github.com/chubrik/LogicArrows/blob/main/ru/computer-v2/programming.md#%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8)
 
 <br>
+
 
 ## Таблица инструкций
 <table>
@@ -34,10 +32,8 @@ cmp ***X***, ***Y*** | Из ***X*** вычитает ***Y***, выставляе
   <tbody>
     <tr>
       <th>0</th>
-      <td align="center" colspan="2">nop</td><td align="center">wait</td><td align="center">hlt</td>
-      <td align="center">call</td><td align="center">jmp</td><td align="center">ret</td><td align="center">snd</td>
-      <td align="center">push a</td><td align="center">push b</td><td align="center">push c</td><td align="center">push d</td>
-      <td align="center">pop a</td><td align="center">pop b</td><td align="center">pop c</td><td align="center">pop d</td>
+      <td align="center">nop</td><td align="center">jmp</td><td align="center">wait</td><td align="center">hlt</td>
+      <td align="center" colspan="12">nop</td>
     </tr>
     <tr>
       <th>1</th>
@@ -146,3 +142,37 @@ cmp ***X***, ***Y*** | Из ***X*** вычитает ***Y***, выставляе
     </tr>
   </tbody>
 </table>
+
+
+
+<!--
+
+Инструкция | Описание | Пример кода/<br>влияние на флаги
+---|---|---
+wait | Останавливает выполнение программы, после повторного нажатия кнопки **RUN** | `wait`
+snd | Переключает процессор на вторую таблицу инструкций на один такт | `snd`
+push ***X*** | Копирует значение из ***X*** и помещает в стек | `push a`
+pop ***X*** | Достаёт значение из стека и помещает в ***X*** | `pop a`
+call | Берёт текущее значение из IP, увеличивает на 2, сохраняет в стек и совершает безусловный переход по адресу из операнда | `call 0xC4`
+ret | Берёт значение из стека и совершает безусловный переход по нему | `ret`
+cmp ***X***, ***Y*** | Из ***X*** вычитает ***Y***, выставляет только флаги | Z, S, C, O
+
+
+    <tr>
+      <th>0</th>
+      <td align="center">nop</td><td align="center" colspan="4">nop</td>
+      <td align="center">jmp</td><td align="center" colspan="4">nop</td>
+      <td align="center">wait</td><td align="center" colspan="4">nop</td>
+      <td align="center">hlt</td>
+    </tr>
+
+
+    <tr>
+      <th>0</th>
+      <td align="center" colspan="2">nop</td><td align="center">wait</td><td align="center">hlt</td>
+      <td align="center">call</td><td align="center">jmp</td><td align="center">ret</td><td align="center">snd</td>
+      <td align="center">push a</td><td align="center">push b</td><td align="center">push c</td><td align="center">push d</td>
+      <td align="center">pop a</td><td align="center">pop b</td><td align="center">pop c</td><td align="center">pop d</td>
+    </tr>
+
+    -->
