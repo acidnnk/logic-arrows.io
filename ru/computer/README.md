@@ -1,1 +1,3 @@
 # Здесь пока ничего нет...
+
+Но можно пока посмотреть на [предварительную таблицу инструкций](https://github.com/acidnnk/logic-arrows.io/blob/main/ru/computer/programming.md)
