@@ -86,7 +86,7 @@
       <td valign="top" width="33%">
         <h3>
           <a href="https://logic-arrows.io/map-FgAA2WaJ">
-            <img src="/img/root.png" alt="Корень числа"><br>
+            <img src="/img/root_of_number.png" alt="Корень числа"><br>
             <b>Корень числа</b><br>
           </a>
         </h3>
